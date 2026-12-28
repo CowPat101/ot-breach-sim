@@ -6,6 +6,21 @@
   <img src="docs/media/overview-breach.png" alt="OT Breach Sim showing an active OEM Maintenance VPN assume-breach scenario across IEC 62443 zones in dark mode" width="100%" />
 </p>
 
+## Project Status
+
+- **Stage:** v1 Shipped
+- **Last updated:** 2026-12-28
+
+**Working now**
+
+- The static web app models a synthetic wind farm and runs six assume-breach scenarios with live what-if control toggles.
+- A deterministic graph solver reports attack paths, blast radius, violated IEC 62443 zones and conduits, and a risk score.
+- The README records 12/12 unit tests passed and a successful production build.
+
+**Up next**
+
+- No next milestone is recorded in this repository.
+
 ## What it is & why it exists
 
 Operational technology (OT) wind farms depend on a web of third-party suppliers—turbine OEMs, SCADA vendors, firewall MSPs, firmware pipelines, and physical-security contractors. When one supplier is compromised, the real question is not *if* an entry point exists, but **how far the blast radius reaches** across IEC 62443 zones and conduits before technical or contractual controls stop it.
