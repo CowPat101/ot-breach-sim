@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="OT Breach Sim — Interactive wind-farm OT supplier assume-breach and blast-radius simulator">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1222" />
+      <stop offset="55%" stop-color="#111c34" />
+      <stop offset="100%" stop-color="#0f2537" />
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="conduitGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card background (crisp in both GitHub light and dark themes) -->
+  <rect x="2" y="2" width="1196" height="276" rx="20" fill="url(#bgGrad)" stroke="#263854" stroke-width="2" />
+
+  <!-- Subtle background grid lines -->
+  <g stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1">
+    <line x1="60" y1="70" x2="1140" y2="70" />
+    <line x1="60" y1="140" x2="1140" y2="140" />
+    <line x1="60" y1="210" x2="1140" y2="210" />
+  </g>
+
+  <!-- Left vertical accent bar -->
+  <rect x="56" y="76" width="7" height="128" rx="3.5" fill="url(#accentBar)" />
+
+  <!-- Evergreen Title & Timeless Tagline ONLY -->
+  <text x="86" y="132" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="54" font-weight="800" fill="#f8fafc" letter-spacing="-0.03em">
+    OT Breach Sim
+  </text>
+  <text x="88" y="176" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="500" fill="#94a3b8" letter-spacing="-0.01em">
+    Interactive wind-farm OT supplier assume-breach and blast-radius simulator
+  </text>
+
+  <!-- Right-hand visual motif: stylized wind turbine + IEC 62443 zone rings & conduits -->
+  <g transform="translate(860, 22)">
+    <!-- Concentric zone rings -->
+    <circle cx="170" cy="118" r="102" fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="6 6" />
+    <circle cx="170" cy="118" r="68" fill="none" stroke="#10b981" stroke-opacity="0.28" stroke-width="1.8" />
+    <circle cx="170" cy="118" r="34" fill="#10b981" fill-opacity="0.1" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.5" />
+
+    <!-- Conduit lines & boundary nodes -->
+    <path d="M 38 74 Q 100 92 170 118" fill="none" stroke="#ef4444" stroke-width="2.4" stroke-dasharray="6 4" />
+    <path d="M 38 164 Q 104 144 170 118" fill="none" stroke="url(#conduitGlow)" stroke-width="2.4" />
+    <path d="M 170 118 Q 228 96 278 72" fill="none" stroke="url(#conduitGlow)" stroke-width="2.2" />
+
+    <!-- External supplier nodes -->
+    <circle cx="38" cy="74" r="9" fill="#0b1222" stroke="#ef4444" stroke-width="2.5" />
+    <circle cx="38" cy="164" r="9" fill="#0b1222" stroke="#38bdf8" stroke-width="2.5" />
+    <circle cx="278" cy="72" r="8" fill="#0b1222" stroke="#10b981" stroke-width="2.5" />
+
+    <!-- Stylized Wind Turbine at center of protected OT zone -->
+    <g transform="translate(170, 118)">
+      <!-- Tower -->
+      <line x1="0" y1="4" x2="0" y2="72" stroke="#e2e8f0" stroke-width="3.5" stroke-linecap="round" />
+      <line x1="-18" y1="72" x2="18" y2="72" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" />
+      <!-- Three rotor blades -->
+      <path d="M 0 0 L -4 -44 L 4 -44 Z" fill="#f8fafc" />
+      <path d="M 0 0 L 38 20 L 34 27 Z" fill="#e2e8f0" />
+      <path d="M 0 0 L -38 20 L -34 27 Z" fill="#cbd5e1" />
+      <!-- Nacelle hub -->
+      <circle cx="0" cy="0" r="6" fill="#38bdf8" stroke="#0b1222" stroke-width="2" />
+    </g>
+  </g>
+</svg>
